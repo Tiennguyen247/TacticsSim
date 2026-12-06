@@ -1,0 +1,6 @@
+out/
+replays/
+*.class
+*.jar
+.vscode/
+.DS_Store
